@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: nexus-notes-ai-api
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./nexus_notes.db
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: EMBEDDING_MODEL
+        value: all-MiniLM-L6-v2
+      - key: EMBEDDING_BACKEND
+        value: auto
+      - key: SEED_SAMPLE_DATA
+        value: "true"

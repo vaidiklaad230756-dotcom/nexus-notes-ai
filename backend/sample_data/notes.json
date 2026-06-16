@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Transformer embeddings for research notes",
+    "content": "Compare sentence transformer embeddings for organizing paper summaries. Track clustering quality, semantic search latency, and how related work can be surfaced across research projects.",
+    "category": "Research",
+    "tags": ["research", "machinelearning", "embeddings"]
+  },
+  {
+    "title": "Internship application tracker",
+    "content": "Create a weekly routine for internship applications. Prioritize machine learning roles, update the resume for each role, and keep notes on referrals, recruiter conversations, and deadlines.",
+    "category": "Career",
+    "tags": ["career", "internship"]
+  },
+  {
+    "title": "Capstone project idea: AI knowledge map",
+    "content": "Build a system that clusters notes from classes, research papers, and project logs into a visual knowledge map. Use context references to recommend next reading.",
+    "category": "Projects",
+    "tags": ["project", "college", "ai"]
+  },
+  {
+    "title": "Market research for productivity tools",
+    "content": "Analyze how professional productivity tools create trust through calm interfaces, fast search, reliable collaboration, and smart organization instead of heavy manual folder management.",
+    "category": "Business",
+    "tags": ["business", "productivity"]
+  },
+  {
+    "title": "Literature review structure",
+    "content": "Organize the literature review by research question, methodology, datasets, and findings. Connect papers that use similar evaluation metrics or problem statements.",
+    "category": "Research",
+    "tags": ["research", "writing"]
+  },
+  {
+    "title": "Machine learning project backlog",
+    "content": "Ideas include a document classifier, semantic duplicate finder, resume keyword analyzer, and a small recommendation engine for study material based on existing notes.",
+    "category": "Projects",
+    "tags": ["machinelearning", "ideas", "project"]
+  },
+  {
+    "title": "College exam preparation plan",
+    "content": "Group lecture notes by topic, mark weak areas, schedule revision blocks, and connect assignments with exam questions to identify recurring concepts.",
+    "category": "College",
+    "tags": ["college", "study"]
+  },
+  {
+    "title": "Startup concept validation",
+    "content": "Interview knowledge workers about how they lose useful notes across tools. Validate willingness to pay for automatic organization, semantic search, and duplicate cleanup.",
+    "category": "Business",
+    "tags": ["business", "startup"]
+  },
+  {
+    "title": "Research notes on transformer embeddings",
+    "content": "Evaluate sentence transformer embeddings for clustering paper notes. Measure semantic search quality, response time, and the usefulness of related work recommendations.",
+    "category": "Research",
+    "tags": ["research", "machinelearning", "embeddings"]
+  }
+]
